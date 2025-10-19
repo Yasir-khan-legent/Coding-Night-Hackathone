@@ -1,0 +1,283 @@
+/* ==== RESET ==== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: radial-gradient(circle at top left, #0f172a, #1e293b, #111827);
+  color: #f8fafc;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 80px 15px 60px;
+  overflow-x: hidden;
+}
+
+/* ==== LOGOUT BUTTON ==== */
+.logout-btn {
+  position: fixed;              /* Always stay on top */
+  top: 18px;
+  right: 20px;
+  background: #ef4444;          /* Red tone */
+  color: #fff;
+  border: none;
+  border-radius: 10%;           /* Circle shape */
+  width: 100px;
+  height: 38px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 0 8px rgba(239, 68, 68, 0.5);
+  z-index: 9999;
+  transition: all 0.3s ease;
+}
+
+.logout-btn:hover {
+  background: #dc2626;          /* Darker red on hover */
+  transform: scale(1.1);
+  box-shadow: 0 0 12px rgba(239, 68, 68, 0.7);
+}
+
+
+/* ==== HEADER ==== */
+.home-header {
+  width: 100%;
+  text-align: center;
+  margin-top: 60px;
+}
+
+h1 {
+  font-size: 2.3rem;
+  background: linear-gradient(90deg, #7c3aed, #06b6d4);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+p.tagline {
+  color: #94a3b8;
+  font-size: 1rem;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+/* ==== MAIN CONTAINER ==== */
+.container {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  max-width: 650px;
+  width: 100%;
+  padding: 30px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(12px);
+}
+
+label {
+  display: block;
+  font-size: 0.9rem;
+  margin-bottom: 6px;
+  color: #cbd5e1;
+}
+
+textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 16px;
+  border: none;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.08);
+  color: #f8fafc;
+  font-size: 0.95rem;
+  outline: none;
+  transition: 0.3s;
+  resize: none;
+}
+
+textarea:focus {
+  border: 1px solid #7c3aed;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+button {
+  width: 100%;
+  background: linear-gradient(90deg, #7c3aed, #06b6d4);
+  border: none;
+  padding: 14px;
+  border-radius: 12px;
+  font-size: 1rem;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+/* ==== RESULT ==== */
+.result {
+  margin-top: 30px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 20px;
+  border-radius: 14px;
+  max-height: 400px;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #7c3aed transparent;
+}
+
+.result h2 {
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+  color: #f1f5f9;
+}
+
+.result p {
+  color: #cbd5e1;
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+/* ==== SAVED PITCHES ==== */
+.my-pitches {
+  margin-top: 40px;
+  padding: 20px;
+  width: 100%;
+  max-width: 700px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 14px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.my-pitches h2 {
+  color: #a5b4fc;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.pitch-card {
+  background: #2a2a2a;
+  padding: 15px;
+  border-radius: 10px;
+  margin-top: 10px;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.08);
+}
+
+.pitch-card h3 {
+  color: #7dd3fc;
+  font-size: 1rem;
+}
+
+.pitch-card p {
+  color: #e2e8f0;
+  margin-top: 6px;
+}
+
+.pitch-card small {
+  color: #94a3b8;
+  display: block;
+  margin-top: 5px;
+  font-size: 0.8rem;
+  text-align: right;
+}
+
+/* ==== FOOTER ==== */
+footer {
+  margin-top: 40px;
+  text-align: center;
+  color: #64748b;
+  font-size: 0.85rem;
+}
+
+/* ==== RESPONSIVE ==== */
+@media (max-width: 768px) {
+  body {
+    padding: 70px 10px;
+  }
+
+  h1 {
+    font-size: 1.9rem;
+  }
+
+  .container {
+    padding: 22px;
+  }
+
+  .logout-btn {
+    top: 15px;
+    right: 15px;
+    padding: 8px 14px;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  h1 {
+    font-size: 1.6rem;
+  }
+
+  .container {
+    padding: 18px;
+  }
+
+  .logout-btn {
+    top: 12px;
+    right: 12px;
+    padding: 6px 12px;
+    font-size: 12px;
+  }
+}
+
+
+
+
+.pitches-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.clear-all-btn {
+  background-color: #e63946;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: 0.2s;
+}
+.clear-all-btn:hover {
+  background-color: #b91c1c;
+}
+
+.delete-btn {
+  background-color: #f87171;
+  color: white;
+  border: none;
+  padding: 4px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  margin-top: 5px;
+  transition: 0.2s;
+}
+.delete-btn:hover {
+  background-color: #dc2626;
+}
